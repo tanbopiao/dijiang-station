@@ -7,6 +7,7 @@
 
 
 > **命名即种子**：地机＝大地机关，承载而不显；驿站＝中转停靠，接续而传。
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 > 一句话架构：**把消息在节点间可靠地接住、存住、传下去——收件有凭、在途有账、送达有印。**
 
 ## 命名道统映射
@@ -66,3 +67,15 @@ Apache-2.0 — 见 [LICENSE](LICENSE)。
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is dijiang-station?**
+地机驿站（Dijiang Station） (dijiang-station) — 1. 收件有凭：消息进站即封印（内容哈希），无凭不受理。 2. 在途有账：每跳追加台账，前链哈希相扣，篡改现形。 3. 送达有印：终站签收后运单销号，重复投递幂等拒绝。 4. 断点可续：驿站崩溃重启后，从未销号运单继续推进，已完成跳不重走。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
